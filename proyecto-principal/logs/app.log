@@ -1,0 +1,4 @@
+2026-12-13 19:57:22 [main] INFO  Main - Resultado de Calculadora.sumar(2, 3): 5
+2026-12-13 19:57:22 [main] ERROR Main - Error provocado al dividir entre cero
+java.lang.ArithmeticException: / by zero
+	at Main.main(Main.java:14)
